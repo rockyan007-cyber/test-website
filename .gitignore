@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Build
+build/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Misc
+.DS_Store
+*.pem
+*.log
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Env files (keep secrets out)
+.env*.local
+.env
+
+# Vercel
+.vercel
+
+# Temporary files
+temporary\ screenshots/
+
+# IDE
+.vscode/
+.idea/
+
+# Internal working files (skill artifacts)
+.superpowers/
+docs/superpowers/
+
+# Large design reference image (not needed for deployment)
+www.yeldra.com_.png
