@@ -18,7 +18,7 @@ const CybercoreBackground: React.FC<CybercoreBackgroundProps> = ({
     const generated = Array.from({ length: beamCount }).map((_, i) => {
       const riseDur = Math.random() * 3 + 5   // 5–8s rise
       const fadeDur = riseDur                // sync fade
-      const type = Math.random() < 0.15 ? 'secondary' : 'primary'
+      const type = (Math.random() < 0.15 ? 'secondary' : 'primary') as 'primary' | 'secondary'
       return {
         id: i,
         type,
